@@ -1,0 +1,44 @@
+# Regenerates profile/README.md, the public home page of the organisation, and commits it when it
+# changed. The badges are live by themselves: a run only refreshes the LIST (a new repository, a new
+# group, a first package, a first coverage report). It runs when the template or the groups change,
+# and by hand (Actions > Profile > Run workflow) after a new repository.
+#
+# The token: GITHUB_TOKEN is enough, the page lists public repositories only.
+name: Profile
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - profile/README.template.md
+      - profile/groups.json
+      - scripts/profile.py
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile
+
+jobs:
+  readme:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - name: Generate profile/README.md
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/profile.py
+      - name: Commit it when it changed
+        run: |
+          set -euo pipefail
+          if git diff --quiet -- profile/README.md; then
+            echo "profile/README.md is up to date"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "profile: regenerated" -- profile/README.md
+          git push

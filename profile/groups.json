@@ -1,0 +1,34 @@
+{
+  "_comment": "Page order and grouping of the public repositories. A public repository missing here lands in Other; hidden ones never show. describe fills an empty GitHub description; docker names the Docker Hub images of a repository whose image is not named after it.",
+  "groups": [
+    {"name": "Gateway and cluster", "repos": ["meerkat-ce", "plug", "meerkat-demo"]},
+    {"name": "Server libraries", "repos": ["livewire", "granted", "nestjs-amqp", "smbserver", "pdfbox"]},
+    {"name": "Angular", "repos": ["rail-nav", "row-actions", "split-button", "timezone-select", "loading-indicator", "store", "resizable"]},
+    {"name": "Web components", "repos": ["geojson-editor", "interactive-code", "softwarity-projects"]},
+    {"name": "Aviation weather and maps", "repos": ["draw-adapter", "sigmet-draw", "sigwx-draw", "tac-editor", "ttaaii-provider"]},
+    {"name": "Developer tools", "repos": ["release-flow", "polyglot", "angular-i18n-cli", "aipilot-cli", "xliff-saas"]},
+    {"name": "Apps", "repos": ["dividende-vs-salary", "pyrodia"]},
+    {"name": "Legacy", "repos": ["ldap", "totp", "spring-jwt", "archway-observable", "website"]},
+    {"name": "Forks", "repos": ["tinode", "webpush"]}
+  ],
+  "hidden": ["linkedin-poster"],
+  "describe": {
+    "release-flow": "GitHub Action: one manual choice (patch, minor, major) turns into a complete release",
+    "smbserver": "SMB 2 file server in pure Go, as a library",
+    "pdfbox": "Spring Boot service that turns HTML into PDF, including PDF/A",
+    "pyrodia": "Real-time sliding pipe puzzle game",
+    "dividende-vs-salary": "SASU simulator: dividends or salary",
+    "meerkat-demo": "Static demo gateway for the Meerkat Companion app",
+    "aipilot-cli": "Bridge your terminal to the AIPilot mobile app",
+    "xliff-saas": "XLIFF translation service",
+    "ldap": "LDAP authentication for reactive Java",
+    "totp": "TOTP for Java",
+    "spring-jwt": "JWT from the header, for microservices behind the Archway gateway",
+    "website": "Archway website (Docusaurus)",
+    "archway-observable": "Archway observability client"
+  },
+  "docker": {
+    "meerkat-ce": ["meerkat-ce", "meerkat"],
+    "tinode": ["tinode-postgres-cipher"]
+  }
+}
