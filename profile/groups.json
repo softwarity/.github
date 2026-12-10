@@ -4,14 +4,14 @@
     {"name": "Gateway and cluster", "repos": ["meerkat-ce", "plug", "meerkat-demo"]},
     {"name": "Server libraries", "repos": ["livewire", "granted", "nestjs-amqp", "smbserver", "pdfbox"]},
     {"name": "Angular", "repos": ["rail-nav", "row-actions", "split-button", "timezone-select", "loading-indicator", "store", "resizable"]},
-    {"name": "Web components", "repos": ["geojson-editor", "interactive-code", "softwarity-projects"]},
+    {"name": "Web components", "repos": ["geojson-editor", "interactive-code"]},
     {"name": "Aviation weather and maps", "repos": ["draw-adapter", "sigmet-draw", "sigwx-draw", "tac-editor", "ttaaii-provider"]},
     {"name": "Developer tools", "repos": ["release-flow", "polyglot", "angular-i18n-cli", "aipilot-cli", "xliff-saas"]},
     {"name": "Apps", "repos": ["dividende-vs-salary", "pyrodia"]},
     {"name": "Legacy", "repos": ["ldap", "totp", "spring-jwt", "archway-observable", "website"]},
     {"name": "Forks", "repos": ["tinode", "webpush"]}
   ],
-  "hidden": ["linkedin-poster"],
+  "hidden": ["linkedin-poster", "softwarity-projects"],
   "describe": {
     "release-flow": "GitHub Action: one manual choice (patch, minor, major) turns into a complete release",
     "smbserver": "SMB 2 file server in pure Go, as a library",
